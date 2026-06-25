@@ -1,0 +1,2 @@
+# proyecto_de_plataformas_de_negocios_ls
+epico
